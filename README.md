@@ -13,6 +13,8 @@ Control and automation engineer in Basra, Iraq. I teach PLC programming in Arabi
 
 - [st-lab](https://github.com/husseinfadhelx/st-lab): the simulator, with a live ladder view and Siemens SCL export
 - [structured-text-by-example](https://github.com/husseinfadhelx/structured-text-by-example): 34 programs you can run in the browser
+- [automation-field-tools](https://github.com/husseinfadhelx/automation-field-tools): 4-20 mA, Modbus RTU and Ex marking tools in one offline page
+- [industrial-automation-glossary-ar-en](https://github.com/husseinfadhelx/industrial-automation-glossary-ar-en): 52 automation terms in Arabic and English
 
 <div dir="rtl">
 
