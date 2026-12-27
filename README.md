@@ -15,6 +15,9 @@ Control and automation engineer in Basra, Iraq. I teach PLC programming in Arabi
 - [structured-text-by-example](https://github.com/husseinfadhelx/structured-text-by-example): 34 programs you can run in the browser
 - [automation-field-tools](https://github.com/husseinfadhelx/automation-field-tools): 4-20 mA, Modbus RTU and Ex marking tools in one offline page
 - [industrial-automation-glossary-ar-en](https://github.com/husseinfadhelx/industrial-automation-glossary-ar-en): 52 automation terms in Arabic and English
+- [esp32-pid-controller](https://github.com/husseinfadhelx/esp32-pid-controller): wireless PID position control for a DC gear motor, with a live web graph
+- [fluidnc-web-dashboard](https://github.com/husseinfadhelx/fluidnc-web-dashboard): browser control panel for FluidNC (ESP32) CNC machines
+- [hs-os](https://github.com/husseinfadhelx/hs-os): an attempt to turn a cheap Android phone into an IIoT gateway
 
 <div dir="rtl">
 
